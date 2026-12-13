@@ -1,13 +1,10 @@
+-- Not the active colorscheme (sora is). Kept around and loaded on demand:
+-- lazy.nvim loads it automatically when you run `:colorscheme nord`.
+-- (lualine's "nord" theme is built into lualine and doesn't need this plugin.)
 return {
   "shaunsingh/nord.nvim",
-  lazy = false,
-  priority = 1000,
-  config = function()
-    -- Disable background transparency
+  lazy = true,
+  init = function()
     vim.g.nord_disable_background = false
-
-    -- Set the colorscheme
---    vim.cmd.colorscheme("nord")
   end,
 }
-

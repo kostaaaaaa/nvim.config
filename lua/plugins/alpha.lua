@@ -1,7 +1,7 @@
 return {
   {
     "goolord/alpha-nvim",
-    dependencies = { "echasnovski/mini.icons" },
+    dependencies = { "nvim-mini/mini.icons" },
     config = function()
       local alpha = require("alpha")
       local dashboard = require("alpha.themes.startify")
@@ -26,7 +26,7 @@ return {
       dashboard.section.header.opts.hl = "AlphaHeader"
 
       vim.api.nvim_set_hl(0, "AlphaHeader", {
-        fg = "#B39DDB", 
+        fg = "#B39DDB",
         bold = true,
       })
 

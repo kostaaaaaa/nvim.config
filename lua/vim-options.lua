@@ -1,10 +1,12 @@
-vim.cmd("set expandtab")
-vim.cmd("set tabstop=2")
-vim.cmd("set softtabstop=2")
-vim.cmd("set shiftwidth=2")
-vim.g.mapleader= " "
+-- Leader must be set before lazy.nvim loads plugins (init.lua requires this file first).
+vim.g.mapleader = "\\"
 
-vim.opt.nu = true
+-- Indentation: 2 spaces
+vim.opt.expandtab = true
+vim.opt.tabstop = 2
+vim.opt.softtabstop = 2
+vim.opt.shiftwidth = 2
+
+-- Hybrid line numbers: absolute on the cursor line, relative elsewhere.
+vim.opt.number = true
 vim.opt.relativenumber = true
-vim.o.statuscolumn = "%r"
-
