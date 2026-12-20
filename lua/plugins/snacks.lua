@@ -6,6 +6,8 @@ return {
   lazy = false,
   priority = 1000, -- bigfile must be set up before any file is read
   opts = {
+    -- quantikz circuits are previewed by quantikz-preview.nvim (lua/plugins/quantikz-preview.lua)
+    image = { enabled = true, doc = { inline = false, float = true } },
     bigfile = { enabled = true }, -- disable heavy features (LSP, treesitter...) on huge files
     indent = { enabled = true }, -- indent guides + highlight of the current scope
     words = { enabled = true }, -- highlight LSP references of the word under the cursor
